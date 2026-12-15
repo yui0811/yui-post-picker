@@ -1,0 +1,1826 @@
+{
+ "run": "run-20261215",
+ "created_at": "2026-12-15T21:33:47+09:00",
+ "posts": [
+  {
+   "id": "01",
+   "title": "古代エジプト風ファンタジーのミイラ衣装",
+   "source_url": "https://x.com/akagi401/status/2132451002553172082",
+   "author": "akagi401",
+   "posted_at": "2026-12-14T12:21:52.000Z",
+   "metrics": {
+    "likes": 878,
+    "reposts": 59,
+    "replies": 1,
+    "impressions": 29211,
+    "quotes": 9,
+    "bookmarks": 598
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/01/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/01/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/01/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/01/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/01/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/01/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/01/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/01/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/01/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/01/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/01/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/01/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/01/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/01/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/01/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/01/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "神殿で撮影"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "古代エジプト風の衣装を着せてもらった。白い布にうっすら紫が入ってて、光の当たり方で色が変わるのがきれい。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "神秘的な衣装💜"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "エジプト風の衣装きてみた💜\n袖がひらひらしてて動きやすい✨"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "こういう衣装似合う？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "神殿みたいなところで撮ってもらったよ。金の飾りとかスカラベのベルトがお気に入り。こういうファンタジー系の衣装、私に似合ってると思う？"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "title": "デニムジャケットのスタジオファッション",
+   "source_url": "https://x.com/AaqibVx/status/2132476973004042334",
+   "author": "AaqibVx",
+   "posted_at": "2026-12-14T14:05:04.000Z",
+   "metrics": {
+    "likes": 69,
+    "reposts": 4,
+    "replies": 17,
+    "impressions": 1681,
+    "quotes": 0,
+    "bookmarks": 27
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/02/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/02/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/02/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/02/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/02/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/02/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/02/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/02/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/02/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/02/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/02/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/02/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/02/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/02/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/02/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/02/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "デニムの日"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "デニムジャケットにキャップで、ちょっとストリートっぽくしてみた。スタジオの青い背景がかっこいい。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "キャップコーデ🧢"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "デニム×キャップの日🧢\nスニーカーは白黒のレトロなやつ👟"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "キャップって似合う？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "今日はデニムのセットアップで撮影してきた。キャップかぶると雰囲気変わるよね。私はキャップありとなし、どっちがいいと思う？"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "title": "荒野の魔法使いアッシュン・アーカニスト",
+   "source_url": "https://x.com/Le_Tavernicole/status/2132449140692922727",
+   "author": "Le_Tavernicole",
+   "posted_at": "2026-12-14T12:14:28.000Z",
+   "metrics": {
+    "likes": 49,
+    "reposts": 7,
+    "replies": 6,
+    "impressions": 1358,
+    "quotes": 7,
+    "bookmarks": 10
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/03/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/03/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/03/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/03/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/03/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/03/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/03/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/03/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/03/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/03/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/03/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/03/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/03/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/03/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/03/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/03/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "荒野の魔法使い"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "もし魔法の世界が滅びたら、魔法使いはどんな服を着るんだろう。そんな設定の衣装を着てみた。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "マントお気に入り"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "ボロボロのマントに革のベスト、腰には古い魔導書📖\n設定が凝ってて楽しい衣装だった"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "魔法使えるなら何する？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "終末後の荒野を旅する魔法使い、っていう衣装。継ぎはぎのマントが好き。みんななら魔法が使えたら何したい？"
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "title": "窓辺のケーブルニットとブラウンパンツ",
+   "source_url": "https://x.com/aytacaltintepe/status/2132665699042804197",
+   "author": "aytacaltintepe",
+   "posted_at": "2026-12-15T02:35:00.000Z",
+   "metrics": {
+    "likes": 48,
+    "reposts": 1,
+    "replies": 2,
+    "impressions": 1777,
+    "quotes": 0,
+    "bookmarks": 19
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/04/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/04/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/04/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/04/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/04/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/04/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/04/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/04/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/04/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/04/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/04/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/04/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/04/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/04/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/04/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/04/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "ゆるニット"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "クリーム色のケーブルニットにブラウンのパンツ。窓の光がちょうどよくて、部屋でのんびり。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "冬の部屋着🧶"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "ケーブルニットであったかい🧶\n今日は家でゆっくりする日☕"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "部屋着は何派？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "ニットの季節になってきたね。ゆるいパンツと合わせると楽ちんで好き。みんなの家での部屋着ってどんな感じ？"
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "title": "猫耳パーカーでこたつと猫たち",
+   "source_url": "https://x.com/AIXyu1v/status/2132742465631498559",
+   "author": "AIXyu1v",
+   "posted_at": "2026-12-15T07:40:02.000Z",
+   "metrics": {
+    "likes": 45,
+    "reposts": 6,
+    "replies": 5,
+    "impressions": 1180,
+    "quotes": 7,
+    "bookmarks": 9
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/05/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/05/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/05/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/05/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/05/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/05/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/05/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/05/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/05/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/05/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/05/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/05/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/05/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/05/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/05/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/05/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "こたつと猫"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "猫耳パーカー着てこたつに入ったら、もう動けなくなった。猫たちもみんな集まってくる。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "冬の幸せ時間🐱"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "猫耳パーカーとあったかいこたつ🐱\nみかん食べながら猫とごろごろ🍊"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "こたつ派？ストーブ派？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "こたつに入ると本当に出られなくなるよね。猫も一緒だとなおさら。みんなは冬、こたつ派？それともストーブ派？"
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "title": "夏の豪雨で無人駅に閉じ込められて",
+   "source_url": "https://x.com/nox_field27/status/2132594167843115082",
+   "author": "nox_field27",
+   "posted_at": "2026-12-14T21:50:45.000Z",
+   "metrics": {
+    "likes": 40,
+    "reposts": 2,
+    "replies": 1,
+    "impressions": 1468,
+    "quotes": 0,
+    "bookmarks": 10
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/06/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/06/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/06/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/06/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/06/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/06/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/06/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/06/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/06/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/06/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/06/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/06/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/06/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/06/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/06/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/06/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "急な雨"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "夏の急な雨でびしょ濡れ。無人駅でタクシー待ちしてたけど、全然来なかった。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "ずぶ濡れの日☔"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "いきなりの大雨でずぶ濡れ☔\n傘こわれて、もう笑うしかなかった"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "雨の日どうしてる？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "天気予報見たのに傘持たなかったの完全にミス。雨の日って出かけるの面倒にならない？みんなは雨の日なにしてる？"
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "title": "海辺のビーチハウスで三色アイス",
+   "source_url": "https://x.com/CyberTotal2026/status/2132720812163748103",
+   "author": "CyberTotal2026",
+   "posted_at": "2026-12-15T06:14:00.000Z",
+   "metrics": {
+    "likes": 39,
+    "reposts": 1,
+    "replies": 0,
+    "impressions": 2014,
+    "quotes": 0,
+    "bookmarks": 13
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/07/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/07/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/07/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/07/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/07/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/07/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/07/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/07/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/07/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/07/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/07/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/07/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/07/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/07/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/07/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/07/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "海でアイス"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "海の近くのカフェで三色アイス食べた。夕方の海がオレンジできれいだった。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "三色アイス🍨"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "海辺で三色アイス🍨\n夕焼けがきれいすぎた🌅"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "アイス何味好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "三色アイスって子どものころよく食べてた気がする。赤と緑どっちから食べる派？みんなの好きなアイスの味は？"
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "title": "白い部屋着で鏡越し自撮り",
+   "source_url": "https://x.com/CyberTotal2026/status/2132754282810343637",
+   "author": "CyberTotal2026",
+   "posted_at": "2026-12-15T08:27:00.000Z",
+   "metrics": {
+    "likes": 37,
+    "reposts": 2,
+    "replies": 0,
+    "impressions": 1381,
+    "quotes": 0,
+    "bookmarks": 10
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/08/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/08/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/08/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/08/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/08/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/08/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/08/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/08/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/08/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/08/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/08/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/08/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/08/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/08/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/08/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/08/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "おうち時間"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "白い部屋着に着替えて、冷たい飲み物飲みながら鏡で自撮り。こういう時間が好き。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "部屋でまったり🤍"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "白い部屋着でおうち時間🤍\n氷入りのドリンクがおいしい🧊"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "家では何飲む？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "家でゆっくりする日は部屋着がいちばん落ち着く。みんなは家で何飲んでることが多い？"
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "title": "ベッドでハローキティのパジャマ",
+   "source_url": "https://x.com/pocky2914/status/2132633391103393904",
+   "author": "pocky2914",
+   "posted_at": "2026-12-15T00:26:37.000Z",
+   "metrics": {
+    "likes": 36,
+    "reposts": 1,
+    "replies": 2,
+    "impressions": 7196,
+    "quotes": 1,
+    "bookmarks": 55
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/09/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/09/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/09/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/09/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/09/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/09/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/09/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/09/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/09/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/09/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/09/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/09/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/09/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/09/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/09/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/09/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "キティのパジャマ"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "ハローキティのパジャマ、かわいくてつい買っちゃった。おうちで過ごす日にぴったり。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "キティちゃん🎀"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "キティのパジャマおそろいで買った🎀\n着てるとテンション上がる"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "キャラもの好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "キャラクターのパジャマって大人になってもかわいいと思う。みんなはキャラもの好き？"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "title": "コーヒーショップ前のストリートスタイル",
+   "source_url": "https://x.com/oye_samia/status/2132717290185515127",
+   "author": "oye_samia",
+   "posted_at": "2026-12-15T06:00:00.000Z",
+   "metrics": {
+    "likes": 36,
+    "reposts": 13,
+    "replies": 18,
+    "impressions": 749,
+    "quotes": 0,
+    "bookmarks": 2
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/10/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/10/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/10/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/10/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/10/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/10/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/10/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/10/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/10/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/10/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/10/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/10/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/10/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/10/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/10/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/10/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "コーヒー休憩"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "コーヒー買って、お店の前でちょっと休憩。日差しが気持ちよかった。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "カフェ日和☕"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "お気に入りのコーヒーショップ☕\n日差しが気持ちいい日だった😎"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "コーヒーは何派？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "最近カフェの前で写真撮るのにハマってる。みんなはコーヒー、ブラック派？ラテ派？"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "title": "高級車の中でiPhone自撮り",
+   "source_url": "https://x.com/filipugc/status/2132759134261178465",
+   "author": "filipugc",
+   "posted_at": "2026-12-15T08:46:17.000Z",
+   "metrics": {
+    "likes": 33,
+    "reposts": 0,
+    "replies": 0,
+    "impressions": 1281,
+    "quotes": 0,
+    "bookmarks": 32
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/11/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/11/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/11/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/11/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/11/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/11/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/11/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/11/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/11/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/11/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/11/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/11/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/11/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/11/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/11/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/11/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "移動中の一枚"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "車の中でふと自撮り。白いトップスは何にでも合わせやすくて便利。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "おでかけ前📱"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "おでかけ前に車の中で自撮り📱\n今日は白トップス🤍"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "移動中なにしてる？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "移動中ってぼーっとしがちだけど、窓からの光がきれいだと撮りたくなる。みんなは移動中なにしてる？"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "title": "夕暮れの海辺を裸足で歩く",
+   "source_url": "https://x.com/nox_field27/status/2132480135085584787",
+   "author": "nox_field27",
+   "posted_at": "2026-12-14T14:17:38.000Z",
+   "metrics": {
+    "likes": 32,
+    "reposts": 2,
+    "replies": 3,
+    "impressions": 1030,
+    "quotes": 0,
+    "bookmarks": 3
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/12/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/12/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/12/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/12/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/12/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/12/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/12/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/12/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/12/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/12/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/12/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/12/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/12/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/12/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/12/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/12/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "夕暮れの海"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "夕方の海沿いを裸足で歩いた。風が気持ちよくて、ずっと歩いてたかった。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "夏の終わりの海🌊"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "夕焼けの海辺をお散歩🌊\nサンダルは手に持って裸足で"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "海は好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "夕方の海ってちょっとさみしい感じがするけど好き。みんなは海、夏と冬どっちが好き？"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "title": "エメラルド背景のセージグリーンスーツ",
+   "source_url": "https://x.com/AaqibVx/status/2132737147686064252",
+   "author": "AaqibVx",
+   "posted_at": "2026-12-15T07:18:55.000Z",
+   "metrics": {
+    "likes": 31,
+    "reposts": 6,
+    "replies": 14,
+    "impressions": 596,
+    "quotes": 0,
+    "bookmarks": 6
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/13/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/13/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/13/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/13/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/13/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/13/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/13/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/13/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/13/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/13/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/13/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/13/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/13/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/13/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/13/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/13/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "グリーンのスーツ"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "セージグリーンのスーツで撮影。背景も緑でまとまってて、ちょっと大人っぽい仕上がり。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "全身グリーン💚"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "セージグリーンのセットアップ💚\nスニーカー合わせでカジュアルに👟"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "スーツって好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "スーツってかっちりしすぎないかなと思ってたけど、色とスニーカー次第で全然変わるね。みんなはスーツスタイル好き？"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "title": "地中海の石壁にもたれて黒いワンピース",
+   "source_url": "https://x.com/oye_samia/status/2132785237444948408",
+   "author": "oye_samia",
+   "posted_at": "2026-12-15T10:30:00.000Z",
+   "metrics": {
+    "likes": 26,
+    "reposts": 8,
+    "replies": 9,
+    "impressions": 507,
+    "quotes": 0,
+    "bookmarks": 1
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/14/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/14/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/14/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/14/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/14/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/14/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/14/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/14/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/14/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/14/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/14/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/14/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/14/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/14/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/14/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/14/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "黒いワンピース"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "黒いワンピースって大人っぽく見えるから好き。夕方の石畳の道で撮ってもらった。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "きれいめコーデ🖤"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "黒いワンピースにパールのボタン🖤\n夕方の光がちょうどよかった"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "ワンピース派？パンツ派？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "黒いワンピースは一枚あると便利だよね。みんなは出かけるときワンピース派？パンツ派？"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "title": "サンクトペテルブルクの朝のコーヒー散歩",
+   "source_url": "https://x.com/oye_samia/status/2132762602245931085",
+   "author": "oye_samia",
+   "posted_at": "2026-12-15T09:00:03.000Z",
+   "metrics": {
+    "likes": 25,
+    "reposts": 10,
+    "replies": 9,
+    "impressions": 566,
+    "quotes": 0,
+    "bookmarks": 1
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/15/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/15/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/15/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/15/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/15/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/15/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/15/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/15/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/15/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/15/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/15/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/15/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/15/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/15/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/15/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/15/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "朝のコーヒー散歩"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "朝にコーヒー買って街をぶらぶら。スウェットのセットアップがいちばん楽。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "朝さんぽ☕"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "朝のコーヒー片手にお散歩☕\nクリーム色のスウェットがお気に入り🤍"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "朝はコーヒー飲む？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "朝の散歩って気持ちいいよね。みんなは朝、コーヒー飲む派？"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "title": "顔を隠して指のすきまからちら見（2コマ漫画）",
+   "source_url": "https://x.com/oronaminlove/status/2132776287714550243",
+   "author": "oronaminlove",
+   "posted_at": "2026-12-15T09:54:26.000Z",
+   "metrics": {
+    "likes": 23,
+    "reposts": 11,
+    "replies": 1,
+    "impressions": 828,
+    "quotes": 1,
+    "bookmarks": 9
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/16/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/16/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/16/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/16/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/16/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/16/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/16/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/16/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/16/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/16/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/16/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/16/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/16/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/16/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/16/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/16/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "はずかしすぎ"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "ちょっと恥ずかしいこと言われて、顔かくしちゃった。でも気になって見ちゃう。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "ちら見👀"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "はずかしくて顔かくしたのに👀\nつい指のすきまから見ちゃう"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "恥ずかしいときどうする？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "恥ずかしいときって顔かくしたくなるよね。みんなは照れたときどうしてる？"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "title": "屋上バーの月夜とスパンコールのドレス",
+   "source_url": "https://x.com/Miu_Prompts/status/2132480239410315682",
+   "author": "Miu_Prompts",
+   "posted_at": "2026-12-14T14:18:03.000Z",
+   "metrics": {
+    "likes": 21,
+    "reposts": 1,
+    "replies": 2,
+    "impressions": 1264,
+    "quotes": 0,
+    "bookmarks": 13
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/17/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/17/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/17/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/17/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/17/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/17/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/17/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/17/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/17/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/17/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/17/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/17/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/17/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/17/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/17/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/17/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "月がきれいな夜"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "屋上のバーで月を見ながら一杯。お酒は弱いけど、こういう時間は好き。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "月と乾杯🥂"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "屋上で満月見ながら乾杯🥂\n夜風が気持ちよかった🌙"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "酔ってないよ？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "一杯だけって言ったのに、気づいたら月をずっと見てた。私、酔ってるように見える？"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "title": "黒レザーコーデの水色スタジオ",
+   "source_url": "https://x.com/dreamydigiarts/status/2132694640897958213",
+   "author": "dreamydigiarts",
+   "posted_at": "2026-12-15T04:30:00.000Z",
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 0,
+    "impressions": 495,
+    "quotes": 0,
+    "bookmarks": 8
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/18/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/18/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/18/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/18/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/18/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/18/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/18/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/18/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/18/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/18/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/18/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/18/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/18/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/18/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/18/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/18/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "レザーコーデ"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "黒のレザーで全身まとめてみた。水色の背景と合わせると意外とかわいい。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "全身ブラック🖤"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "レザーのセットアップで撮影🖤\nかっこいい系もたまにはいいよね"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "レザーって好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "レザーってちょっと強そうに見えるけど、着ると気分上がる。みんなはレザーアイテム持ってる？"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "title": "月夜のロンドンで英国風スクール制服",
+   "source_url": "https://x.com/Alexvhyn/status/2132742455028256923",
+   "author": "Alexvhyn",
+   "posted_at": "2026-12-15T07:40:00.000Z",
+   "metrics": {
+    "likes": 19,
+    "reposts": 1,
+    "replies": 8,
+    "impressions": 2496,
+    "quotes": 0,
+    "bookmarks": 10
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/19/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/19/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/19/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/19/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/19/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/19/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/19/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/19/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/19/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/19/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/19/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/19/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/19/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/19/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/19/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/19/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "夜のロンドン風"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "英国風の制服で、夜の街っぽい雰囲気で撮ってもらった。月明かりがきれい。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "夜の街と制服🌙"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "英国風の制服コーデ🌙\n夜の街灯と月明かりがいい感じ"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "制服コーデ好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "制服っぽいコーデって大人になってから着ると新鮮だよね。みんなは制服コーデ好き？"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "title": "イタリア風カフェで花柄カーディガン",
+   "source_url": "https://x.com/Naiknelofar788/status/2132747271792165264",
+   "author": "Naiknelofar788",
+   "posted_at": "2026-12-15T07:59:08.000Z",
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 12,
+    "impressions": 571,
+    "quotes": 0,
+    "bookmarks": 3
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/20/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/20/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/20/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/20/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261215/20/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/20/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/20/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/20/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/20/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/20/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/20/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/20/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/20/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/20/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261215/20/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261215/20/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "カフェでひと休み"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "イタリア風のカフェに行ってきた。レンガの壁とあったかい照明が落ち着いた。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "カフェ時間☕"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "お花柄のカーディガンでカフェ☕\n小さいカップのコーヒーがかわいかった"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "カフェ行くと何頼む？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "カフェってつい長居しちゃう。みんなはカフェで何頼むことが多い？"
+    }
+   ]
+  }
+ ]
+}
