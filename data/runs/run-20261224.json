@@ -1,0 +1,97 @@
+{
+ "run": "run-20261224",
+ "created_at": "2026-12-24T20:53:31+09:00",
+ "posts": [
+  {
+   "id": "01",
+   "title": "ピンクのクリスマスプリンセスドレス",
+   "source_url": "https://x.com/TicaTica46/status/2135726803339837883",
+   "author": "TicaTica46",
+   "posted_at": "2026-12-23T13:18:44.000Z",
+   "metrics": {
+    "likes": 158,
+    "reposts": 33,
+    "replies": 9,
+    "impressions": 5581,
+    "quotes": 12,
+    "bookmarks": 53
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261224/01/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261224/01/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261224/01/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261224/01/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261224/01/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261224/01/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261224/01/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261224/01/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261224/01/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261224/01/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261224/01/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261224/01/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261224/01/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261224/01/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261224/01/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261224/01/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "ピンクのクリスマスドレス着てみた"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "淡いピンクに雪の結晶の刺繍が入ったクリスマスのプリンセスドレスを着てみました。白いレースとウエストのリボンがかわいくて、鏡の前で何回もくるっと回っちゃった。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "ピンクの雪結晶ドレス❄️🎀 なんだかプリンセス気分"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "今日は淡いピンクのクリスマスドレスでした🎄✨ 雪の結晶の刺繍がきらきらしてて、見ているだけで気分が上がる。こういう甘めのコーデ、冬だけ許される気がする。"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "このドレス、ピンクと赤のクリスマスコーデならどっちが好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "クリスマスの日に着るなら、こういう甘めのプリンセスドレスとシンプルなニットワンピ、どっち派？よかったら教えて。"
+    }
+   ]
+  }
+ ]
+}
