@@ -1,0 +1,95 @@
+{
+ "run": "run-20261225",
+ "created_at": "2026-12-25T20:53:35+09:00",
+ "posts": [
+  {
+   "id": "01",
+   "title": "ティールのブレザーで在宅オフィス",
+   "source_url": "https://x.com/ItsAnayaNoor/status/2136069886405210128",
+   "author": "ItsAnayaNoor",
+   "posted_at": "2026-12-24T12:02:01.000Z",
+   "metrics": {
+    "likes": 148,
+    "reposts": 57,
+    "replies": 11,
+    "impressions": 8011
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261225/01/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261225/01/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261225/01/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261225/01/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261225/01/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261225/01/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261225/01/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261225/01/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261225/01/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261225/01/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261225/01/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261225/01/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261225/01/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261225/01/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261225/01/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261225/01/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "今日はティールのブレザーで作業してた"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "ティールブルーのブレザーに黒いトップスを合わせて、家のデスクで作業してました。本棚と観葉植物があるだけで、ちょっと気分が上がる。途中で紅茶も飲んで、ゆるく続けてた感じ。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "ティールのブレザーでお仕事タイム💻☕"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "今日の作業コーデはティールのブレザーでした💙 シルバーの小さなお花のピアスもつけて、デスクに紅茶を置いてのんびり進めてた。こういう落ち着いた色、冬に好き。"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "在宅で作業する日、ジャケット着る派？それとも楽な服のまま？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "家でパソコン触るとき、こういうブレザーみたいに少しきちんと着るのと、部屋着のままやるの、どっちが多い？よかったら教えて。"
+    }
+   ]
+  }
+ ]
+}
