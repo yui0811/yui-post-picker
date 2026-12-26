@@ -1,0 +1,273 @@
+{
+ "run": "run-20261226",
+ "created_at": "2026-12-26T20:57:30+09:00",
+ "posts": [
+  {
+   "id": "01",
+   "title": "窓辺のアイボリーのワンピース",
+   "source_url": "https://x.com/shaw1one/status/2136500032337822087",
+   "author": "shaw1one",
+   "posted_at": "2026-12-25T16:31:16.000Z",
+   "metrics": {
+    "likes": 105,
+    "reposts": 3,
+    "replies": 1,
+    "impressions": 2155
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261226/01/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/01/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261226/01/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/01/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261226/01/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/01/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/01/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/01/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/01/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/01/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/01/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/01/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/01/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/01/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/01/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/01/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "夜の窓辺で、アイボリーのワンピース着てぼーっとしてた"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "ブラインドから入る光がしましまになってて、部屋がちょっと映画みたいだった。アイボリーのワンピースで椅子に座って、窓の外を見てたら時間を忘れてた。こういう静かな夜、たまにいいなと思う。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "窓辺でひと休み🌙 アイボリーのワンピース"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "今日はアイボリーのサテンワンピースで、窓辺の椅子に座ってた🌙 ブラインドの影が顔に落ちる感じが好きで、しばらくそのまま。本も手元にあって、読むつもりがつい外を見てた📖"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "夜に窓辺でぼーっとする時間、好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "夜、部屋の明かりを落として窓辺に座るのって落ち着くよね。みんなはそういう時間、何して過ごすことが多い？"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "title": "いちごのショートケーキに座るクリスマス衣装",
+   "source_url": "https://x.com/Yura_mel390/status/2136463801520381981",
+   "author": "Yura_mel390",
+   "posted_at": "2026-12-25T14:07:18.000Z",
+   "metrics": {
+    "likes": 89,
+    "reposts": 8,
+    "replies": 1,
+    "impressions": 3269
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261226/02/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/02/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261226/02/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/02/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261226/02/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/02/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/02/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/02/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/02/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/02/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/02/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/02/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/02/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/02/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/02/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/02/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "いちごのショートケーキの上に座ってみた"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "白いフリルのいちご柄ワンピースにベレー帽を合わせて、大きなショートケーキの上に座って写真を撮った。周りにもいちごがいっぱいで、見てるだけで甘い気分になる。クリスマスの飾りも残ってて、ちょっと特別な感じ。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "いちごだらけのケーキに座ってみた🍓🎂"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "白いロリータ風のいちごワンピースで、巨大なショートケーキに座ってみた🍓 リボンもいちごも多くて、自分でもちょっと照れるかわいさ。一切れ持って撮ったのもお気に入り🎂"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "クリスマスケーキ、いちごのショートケーキ派？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "クリスマスケーキって、やっぱりいちごのショートケーキがいちばん好きなんだけど、みんなは何のケーキを選ぶことが多い？"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "title": "雨の南国で石垣に座る",
+   "source_url": "https://x.com/shaw1one/status/2136488436609831056",
+   "author": "shaw1one",
+   "posted_at": "2026-12-25T15:45:11.000Z",
+   "metrics": {
+    "likes": 89,
+    "reposts": 3,
+    "replies": 2,
+    "impressions": 1718
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261226/03/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/03/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261226/03/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/03/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261226/03/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/03/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/03/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/03/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/03/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/03/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/03/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/03/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/03/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/03/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261226/03/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261226/03/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "雨の日、ヤシの木の下の石垣に座ってた"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "グレーのノースリーブにピンクのショートパンツで、雨の中の石垣に座ってた。ヤシの木が濡れてて、空気がひんやりして気持ちよかった。雨の日でも、こういう緑の多い場所は好き。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "雨のヤシの木と石垣🌴☔"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "雨の南国っぽい場所で、石垣に座ってのんびりしてた🌴☔ グレーのトップスとピンクのショートパンツ。葉っぱを傘みたいにかざした写真も撮れて、ちょっと楽しかった。"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "雨の日の外出、好きなほう？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "雨の日って予定を変えたくなることもあるけど、緑がきれいに見えるから好きなんだよね。みんなは雨の日、家にいる派？それとも出かける派？"
+    }
+   ]
+  }
+ ]
+}
