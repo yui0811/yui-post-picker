@@ -1,0 +1,273 @@
+{
+ "run": "run-20261231",
+ "created_at": "2026-12-31T20:59:55+09:00",
+ "posts": [
+  {
+   "id": "01",
+   "title": "コンビニ前の夜",
+   "source_url": "https://x.com/Zackjpnman/status/2138289019629044103",
+   "author": "Zackjpnman",
+   "posted_at": "2026-12-30T15:00:04.000Z",
+   "metrics": {
+    "likes": 69,
+    "reposts": 1,
+    "replies": 3,
+    "impressions": 11634
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261231/01/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/01/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261231/01/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/01/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261231/01/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/01/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/01/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/01/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/01/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/01/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/01/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/01/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/01/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/01/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/01/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/01/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "夜のコンビニ前で、ちょっと休憩してた"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "帰り道にコンビニの前で少し座ってた。夜なのに明るくて、スマホ見てたら時間があっという間だった。ピンクのシャツにプリーツスカート、今日はこういう感じ。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "夜のコンビニ前でひと休み🏪"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "コンビニの明かりがきれいで、つい前の車止めに座っちゃった🏪 スマホ見てるだけの時間だけど、夜の空気がちょうどよくて好き。"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "夜にコンビニ寄るの、好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "夜のコンビニって、明るいのに静かで落ち着くよね。みんなは帰りに寄ることが多い？"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "title": "薄暗いラウンジの黒トップス",
+   "source_url": "https://x.com/Minahil42298354/status/2138275066185994675",
+   "author": "Minahil42298354",
+   "posted_at": "2026-12-30T14:04:37.000Z",
+   "metrics": {
+    "likes": 64,
+    "reposts": 1,
+    "replies": 42,
+    "impressions": 1013
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261231/02/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/02/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261231/02/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/02/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261231/02/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/02/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/02/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/02/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/02/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/02/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/02/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/02/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/02/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/02/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/02/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/02/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "暗めの部屋で、黒のトップスで座ってた"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "照明が少なくて、金色っぽい光だけが残ってる部屋だった。黒いノースリーブに黒のジーンズで、しばらくぼーっとしてた。こういう落ち着いた場所、たまにいい。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "薄暗いラウンジでひと休み🖤"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "今日は黒のノースリーブと黒ジーンズで、落ち着いたラウンジにいた🖤 光がやわらかくて、写真の雰囲気がいつもと違って見えた。"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "暗めの照明の部屋、落ち着く？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "明るすぎない部屋って、なんか話しやすい気がする。みんなはこういう落ち着いた場所、好き？"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "title": "ポテトを食べるゴールドのジャケット",
+   "source_url": "https://x.com/Minahil42298354/status/2138254394520916237",
+   "author": "Minahil42298354",
+   "posted_at": "2026-12-30T12:42:29.000Z",
+   "metrics": {
+    "likes": 38,
+    "reposts": 1,
+    "replies": 20,
+    "impressions": 624
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20261231/03/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/03/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20261231/03/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/03/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20261231/03/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/03/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/03/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/03/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/03/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/03/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/03/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/03/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/03/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/03/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20261231/03/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20261231/03/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "夕方の街で、ポテト食べてた"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "夕方の街を歩いてたら、ついポテトを買っちゃった。ゴールドのジャケットが光に当たって、思ったより写真映えしてた。こういう何でもない時間が好き。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "夕方にポテト🍟 ゴールドのジャケット"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "ゴールドのジャケットで出かけて、街でポテトを食べてた🍟 夕方の光がやさしくて、つい何枚も撮りたくなった。"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "ポテト、みんなは何味が好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "外で食べるポテトって、なんでこんなにおいしいんだろう。みんなのお気に入りの食べ歩き、ある？"
+    }
+   ]
+  }
+ ]
+}
