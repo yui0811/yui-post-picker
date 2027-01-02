@@ -1,0 +1,279 @@
+{
+ "run": "run-20270102",
+ "created_at": "2027-01-02T21:04:52+09:00",
+ "posts": [
+  {
+   "id": "01",
+   "title": "雪の神社で初詣デート",
+   "source_url": "https://x.com/Lotusberry222/status/2138989002967646286",
+   "author": "Lotusberry222",
+   "posted_at": "2027-01-01T13:21:33.000Z",
+   "metrics": {
+    "likes": 383,
+    "reposts": 50,
+    "replies": 5,
+    "impressions": 25964,
+    "quotes": 57,
+    "bookmarks": 355
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20270102/01/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/01/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20270102/01/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/01/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20270102/01/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/01/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/01/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/01/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/01/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/01/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/01/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/01/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/01/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/01/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/01/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/01/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "雪の日に初詣行ってきた"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "お正月に神社まで初詣に行った。雪が少し積もってて、境内がいつもより静かだった。クリーム色のコートに紺のスカートで、寒かったけど歩いてるうちに平気になった。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "雪の神社で初詣してきた⛩️❄️"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "雪の残る神社で初詣⛩️ お守りも買って、絵馬も書いてきた❄️ コートのおかげで思ったより寒くなかった。こういう冬の日、好きかも。"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "今年の初詣、もう行った？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "雪の日の初詣って、人が少なくてゆっくりできるよね。みんなはお正月、神社とお寺どっちに行くことが多い？"
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "title": "夜の光とダークネイビーのコート",
+   "source_url": "https://x.com/AIXyu1v/status/2138998693974192374",
+   "author": "AIXyu1v",
+   "posted_at": "2027-01-01T14:00:03.000Z",
+   "metrics": {
+    "likes": 59,
+    "reposts": 7,
+    "replies": 0,
+    "impressions": 4032,
+    "quotes": 14,
+    "bookmarks": 25
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20270102/02/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/02/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20270102/02/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/02/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20270102/02/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/02/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/02/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/02/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/02/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/02/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/02/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/02/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/02/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/02/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/02/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/02/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "暗いところで撮ったら、ちょっと雰囲気変わった"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "夜っぽい背景でポートレートを撮ってもらった。ネイビーのハイネックのコートで、光が顔の横に入る感じ。いつもより少し大人っぽく見える気がする。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "夜の光で撮ったポートレート✨"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "暗い背景に小さな光が入ってて、写真の雰囲気がいつもと違った✨ ネイビーのコート、思ったより落ち着いて見える。こういう撮り方、たまにはいいね。"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "こういう暗めのポートレート、好き？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "明るい写真と暗い写真、印象がけっこう変わるよね。みんなはポートレート、明るいのと雰囲気あるの、どっちが好き？"
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "title": "新春のお守りと和モダン衣装",
+   "source_url": "https://x.com/AIXyu1v/status/2138968490463605128",
+   "author": "AIXyu1v",
+   "posted_at": "2027-01-01T12:00:02.000Z",
+   "metrics": {
+    "likes": 49,
+    "reposts": 8,
+    "replies": 2,
+    "impressions": 1580,
+    "quotes": 6,
+    "bookmarks": 10
+   },
+   "images": [
+    {
+     "name": "base1.jpg",
+     "kind": "base",
+     "path": "runs/run-20270102/03/base1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/03/base1.jpg"
+    },
+    {
+     "name": "base2.jpg",
+     "kind": "base",
+     "path": "runs/run-20270102/03/base2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/03/base2.jpg"
+    },
+    {
+     "name": "base3.jpg",
+     "kind": "base",
+     "path": "runs/run-20270102/03/base3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/03/base3.jpg"
+    },
+    {
+     "name": "cute1.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/03/cute1.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/03/cute1.jpg"
+    },
+    {
+     "name": "cute2.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/03/cute2.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/03/cute2.jpg"
+    },
+    {
+     "name": "cute3.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/03/cute3.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/03/cute3.jpg"
+    },
+    {
+     "name": "cute4.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/03/cute4.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/03/cute4.jpg"
+    },
+    {
+     "name": "cute5.jpg",
+     "kind": "cute",
+     "path": "runs/run-20270102/03/cute5.jpg",
+     "url": "https://yui0811.github.io/yui-post-picker/runs/run-20270102/03/cute5.jpg"
+    }
+   ],
+   "captions": [
+    {
+     "pattern": "シンプル",
+     "text": "お守りの並んでるとこで撮ってもらった"
+    },
+    {
+     "pattern": "シンプル長文",
+     "text": "新春のお守りが並んでるところで写真を撮った。ピンクの羽織に袴っぽいスカートで、梅の花も飾ってあった。お正月らしい場所で、ちょっと特別な気分になった。"
+    },
+    {
+     "pattern": "絵文字",
+     "text": "お守りがいっぱいのところで撮影した🌸"
+    },
+    {
+     "pattern": "絵文字長文",
+     "text": "色とりどりのお守りと梅の花に囲まれて写真を撮った🌸 ピンクの羽織、お正月っぽくて気に入ってる。こういう和の場所、落ち着く。"
+    },
+    {
+     "pattern": "問いかけ",
+     "text": "お守り、毎年買う？"
+    },
+    {
+     "pattern": "問いかけ長文",
+     "text": "お守りって、色や柄を見てると選ぶのに迷うよね。みんなは今年、何かお願いした？"
+    }
+   ]
+  }
+ ]
+}
